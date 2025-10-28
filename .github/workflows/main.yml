@@ -1,5 +1,6 @@
 name: CI/CD Test
 
+# Khi có push code lên nhánh main thì tự chạy
 on:
   push:
     branches: [ "main" ]
@@ -9,10 +10,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Lấy mã nguồn
+      # Bước 1: Lấy code từ repo
+      - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Chạy pipeline kiểm tra
+      # Bước 2: In ra màn hình (test CI/CD)
+      - name: Run CI/CD test
         run: |
           echo "🚀 CI/CD đang chạy trên GitHub Actions..."
           echo "✅ Thành công rồi Nguyễn Đạt ơi!"
