@@ -1,0 +1,31 @@
+# Bỏ qua thư mục build tạm và cache của Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# Bỏ các thư mục test kết quả
+TestResults/
+*.TestResults/
+
+# Bỏ các file backup
+*.tmp
+*.bak
+*.swp
+
+# Bỏ các thư mục IDE khác
+.vscode/
+*.dbmdl
+*.jfm
+
+# Bỏ các file build output
+*.exe
+*.dll
+*.pdb
+*.db
+
+# Bỏ file publish
+publish/
