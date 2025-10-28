@@ -1,0 +1,18 @@
+name: CI/CD Test
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Lấy mã nguồn
+        uses: actions/checkout@v4
+
+      - name: Chạy pipeline kiểm tra
+        run: |
+          echo "🚀 CI/CD đang chạy trên GitHub Actions..."
+          echo "✅ Thành công rồi Nguyễn Đạt ơi!"
